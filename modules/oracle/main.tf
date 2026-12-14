@@ -157,7 +157,11 @@ resource "aws_db_instance" "read_replica" {
   performance_insights_enabled          = coalesce(var.replica_performance_insights_enabled, var.performance_insights_enabled)
   performance_insights_retention_period = coalesce(var.replica_performance_insights_enabled, var.performance_insights_enabled) ? var.performance_insights_retention_period : null
 
-  tags = merge(local.tags, { "yleo:role" = "read-replica" })
+  tags = merge(
+    var.replica_backup_policy == null ? local.tags : { for k, v in local.tags : k => v if k != "backup:policy" },
+    var.replica_backup_policy != null && var.replica_backup_policy != "" ? { "backup:policy" = var.replica_backup_policy } : {},
+    { "yleo:role" = "read-replica" }
+  )
 
   timeouts {
     create = "${var.db_instance_create_timeout}m"

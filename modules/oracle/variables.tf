@@ -39,6 +39,12 @@ variable "backup_policy" {
   default     = "default-week"
 }
 
+variable "replica_backup_policy" {
+  description = "backup:policy tag for the read replica. null = same as the primary, \"\" = omit the tag."
+  type        = string
+  default     = null
+}
+
 variable "backup_retention_period" {
   description = "How long to keep backups for (in days)"
   type        = number
