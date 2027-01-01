@@ -1,5 +1,19 @@
 # AWS RDS MSSQL
 
+> [!WARNING]
+> **Deprecated.** This module has moved to
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/rds-mssql)
+> and no longer receives updates here. Published versions stay available, but
+> new work should use:
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/rds-mssql"
+> version = "~> 0.4"
+> ```
+>
+> Before moving an existing deployment, read the
+> [migration notes](https://github.com/truemark/terraform-aws-modules/pull/5) and check the plan.
+
 This repo defines an [MSSQL RDS database server](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SQLServer.html).  
 
 This repository creates a SQL Server RDS database instance.

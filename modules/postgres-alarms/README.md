@@ -1,4 +1,19 @@
 # terraform-aws-rds-postgres-alarms
+
+> [!WARNING]
+> **Deprecated.** This module has moved to
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/rds-postgres-alarms)
+> and no longer receives updates here. Published versions stay available, but
+> new work should use:
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/rds-postgres-alarms"
+> version = "~> 0.4"
+> ```
+>
+> Before moving an existing deployment, read the
+> [migration notes](https://github.com/truemark/terraform-aws-modules/pull/5) and check the plan.
+
 This repo defines AWS RDS postgres specific alarm definitions (not Aurora). These alarms monitor postgres replication between master and replica.
 
 Each alarm listed below is created by default. Creation can be disabled by setting the associated alarm create parameter to false. For example, to not create the alarm replica_db_load_anomaly, set the parameter create_replica_db_load_anomaly_alarm to false.

@@ -1,5 +1,19 @@
 # terraform-aws-rds-aurora-mysql-serverless-v2
 
+> [!WARNING]
+> **Deprecated.** This module has moved to
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/rds-aurora-mysql-serverless-v2)
+> and no longer receives updates here. Published versions stay available, but
+> new work should use:
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/rds-aurora-mysql-serverless-v2"
+> version = "~> 0.4"
+> ```
+>
+> Before moving an existing deployment, read the
+> [migration notes](https://github.com/truemark/terraform-aws-modules/pull/5) and check the plan.
+
 This repo generates an [Aurora Serverless v2](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2.html). 
 
 The following parameters are supported:

@@ -1,4 +1,19 @@
 # terraform-aws-mssql-alarms
+
+> [!WARNING]
+> **Deprecated.** This module has moved to
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/rds-mssql-alarms)
+> and no longer receives updates here. Published versions stay available, but
+> new work should use:
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/rds-mssql-alarms"
+> version = "~> 0.4"
+> ```
+>
+> Before moving an existing deployment, read the
+> [migration notes](https://github.com/truemark/terraform-aws-modules/pull/5) and check the plan.
+
 Alarms specific to MSSQL on RDS. 
 
 The following alarms are created by default for the instance in the variable db_instance_id. They are loosely based upon the [documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-metrics.html#rds-cw-metrics-instance). Anomaly alarms have a suffix of _anomaly, and can be disabled with the parameter anomaly_actions_enabled.
