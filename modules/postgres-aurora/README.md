@@ -1,5 +1,19 @@
 # AWS RDS Aurora PostgreSQL
 
+> [!WARNING]
+> **Deprecated.** This module has moved to
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/rds-aurora-postgres)
+> and no longer receives updates here. Published versions stay available, but
+> new work should use:
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/rds-aurora-postgres"
+> version = "~> 0.4"
+> ```
+>
+> Before moving an existing deployment, read the
+> [migration notes](https://github.com/truemark/terraform-aws-modules/pull/5) and check the plan.
+
 This terraform module creates a provisioned Aurora RDS instance with PostgreSQL
 compatability. This module extends the functionality of the module
 "terraform-aws-modules/rds-aurora/aws" providing PostgreSQL specific defaults
